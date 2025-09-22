@@ -20,7 +20,7 @@ This application allows users to input a message, which is then hashed using SHA
    OR
    ```powershell
    python -m venv .venv
-   venv/Scripts/activate
+   venv\Scripts\activate
    pip install -r requirements.txt
    ```
 2. Run the app:
